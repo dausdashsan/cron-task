@@ -1,0 +1,9 @@
+[
+  {
+    "name": "la-belajar-keepalive",
+    "schedule": "*/10 * * * *",
+    "url": "https://la-belajar-adminportal.onrender.com/login",
+    "method": "GET",
+    "timeoutMs": 60000
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "cron",
+  "version": "1.0.0",
+  "description": "Config-driven URL cron via GitHub Actions",
+  "type": "module",
+  "scripts": {
+    "run": "node scripts/run-due-jobs.js",
+    "validate": "node scripts/run-due-jobs.js --dry-run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cron-parser": "^5.0.4"
+  }
+}
