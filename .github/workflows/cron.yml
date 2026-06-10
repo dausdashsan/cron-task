@@ -28,6 +28,3 @@ jobs:
 
       - name: Run due jobs
         run: node scripts/run-due-jobs.js
-        env:
-          # Add secrets referenced in jobs.json as ${VAR_NAME}:
-          # API_TOKEN: ${{ secrets.API_TOKEN }}
